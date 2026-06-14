@@ -50,15 +50,6 @@ library_app/
 
 *(Add screenshots or GIFs of each screen here)*
 
-## 👥 Contribution Credits
-
-| Member | Role | Contribution |
-|--------|------|---------------|
-| Name 1 | Group Lead | Project setup, README, coordination |
-| Name 2 | Developer | Home screen + navigation |
-| Name 3 | Developer | Books management screen |
-| Name 4 | Developer | Issue/Return screen |
-| Name 5 | Developer | Database design + testing |
 
 ## 🔗 Major PRs & Issues
 
